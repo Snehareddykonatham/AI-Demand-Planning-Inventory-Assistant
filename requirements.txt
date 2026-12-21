@@ -1,0 +1,10 @@
+
+pandas
+numpy
+matplotlib
+scikit-learn
+statsmodels
+openpyxl
+google-genai
+ipywidgets
+ipython
